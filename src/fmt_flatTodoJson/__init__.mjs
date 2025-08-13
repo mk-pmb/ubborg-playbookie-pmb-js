@@ -2,7 +2,7 @@
 
 import getOwn from 'getown';
 import is from 'typechecks-pmb';
-import mustBe from 'typechecks-pmb/must-be';
+import mustBe from 'typechecks-pmb/must-be.js';
 import objPop from 'objpop';
 import vTry from 'vtry';
 import yamlify from 'yamlify-safe-pmb';

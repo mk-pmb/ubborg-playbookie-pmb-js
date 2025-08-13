@@ -1,7 +1,7 @@
 // -*- coding: utf-8, tab-width: 2 -*-
 
 import objPop from 'objpop';
-import mustBe from 'typechecks-pmb/must-be';
+import mustBe from 'typechecks-pmb/must-be.js';
 import mustLookupProp from 'must-lookup-prop-in-dict-pmb';
 import aMap from 'map-assoc-core';
 

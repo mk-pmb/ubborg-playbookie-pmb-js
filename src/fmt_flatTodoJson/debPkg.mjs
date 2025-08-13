@@ -2,7 +2,7 @@
 
 import getOwn from 'getown';
 import objPop from 'objpop';
-import mustBe from 'typechecks-pmb/must-be';
+import mustBe from 'typechecks-pmb/must-be.js';
 import aMap from 'map-assoc-core';
 
 import parseDpkgPolicy from '../parseDpkgPolicy.mjs';

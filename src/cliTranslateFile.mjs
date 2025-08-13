@@ -1,7 +1,7 @@
 // -*- coding: utf-8, tab-width: 2 -*-
 
 import parseCliArgs from 'cli-args-parse-dashdash-2402-pmb';
-import mustBe from 'typechecks-pmb/must-be';
+import mustBe from 'typechecks-pmb/must-be.js';
 import pEachSeries from 'p-each-series';
 import readDataFile from 'read-data-file';
 
