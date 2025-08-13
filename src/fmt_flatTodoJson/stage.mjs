@@ -1,6 +1,7 @@
 // -*- coding: utf-8, tab-width: 2 -*-
 
 import debPkg from './debPkg.mjs';
+import noopRes from './noop.mjs';
 
 
 async function translate(ctx) {
@@ -10,7 +11,7 @@ async function translate(ctx) {
     ...debPkg.undefer(popProp.mustBe),
   ];
   if (steps.length) { return steps; }
-  return { meta: 'noop' };
+  return noopRes(ctx);
 }
 
 export default translate;
