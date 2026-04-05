@@ -1,3 +1,4 @@
+#!/usr/bin/env node
 // -*- coding: utf-8, tab-width: 2 -*-
 
 import 'usnam-pmb';

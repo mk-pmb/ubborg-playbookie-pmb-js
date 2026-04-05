@@ -40,7 +40,7 @@ async function lookupTypeTr(typeName, props) {
   let impl;
   try {
     impl = (getOwn(simpleTypes, typeName)
-      || (await import('./' + typeName)).default
+      || (await import('./' + typeName + '.mjs')).default
     );
     mustBe.fun('translation function', impl);
   } catch (impErr) {

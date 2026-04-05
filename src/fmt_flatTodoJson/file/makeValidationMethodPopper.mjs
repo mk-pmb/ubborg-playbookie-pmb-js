@@ -3,7 +3,7 @@
 import mustBe from 'typechecks-pmb/must-be.js';
 import objPop from 'objpop';
 
-import pkgMeta from '../../../package.json';
+import pkgMeta from '../../../package.json' with { type: 'json' };
 
 const pkgDescr = pkgMeta.name + ' v' + pkgMeta.version;
 
