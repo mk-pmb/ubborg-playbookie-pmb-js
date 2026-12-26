@@ -20,7 +20,7 @@
   "bin": "bin/cli.mjs",
   "scripts": {
     "lint": "elp",
-    "test": "elp && nodejs test/all.mjs"
+    "test": "bash test/all.sh"
   },
   "directories": { "test": "test" },
   "eslintConfig": { "extends": "nodejs-pmb" },
